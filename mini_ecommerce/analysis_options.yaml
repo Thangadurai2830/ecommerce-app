@@ -1,0 +1,15 @@
+# Step 1: Project Setup & Architecture Foundation
+# https://dart.dev/guides/language/analysis-options
+
+analyzer:
+  strong-mode:
+    implicit-casts: false
+    implicit-dynamic: false
+
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    - avoid_print
+    - prefer_single_quotes
+    - require_trailing_commas
